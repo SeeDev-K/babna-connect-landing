@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1916" height="821" viewBox="0 0 1916 821" role="img" aria-label="Babna Connect super app banner with mobile application and business dashboard mockups">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff8ec"/>
+      <stop offset="0.55" stop-color="#f7ead4"/>
+      <stop offset="1" stop-color="#fffaf0"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#b9862f"/>
+      <stop offset="0.5" stop-color="#f2cf78"/>
+      <stop offset="1" stop-color="#a56f20"/>
+    </linearGradient>
+    <linearGradient id="dark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#11100e"/>
+      <stop offset="1" stop-color="#030303"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#1c1408" flood-opacity="0.25"/>
+    </filter>
+    <pattern id="zellige" width="82" height="82" patternUnits="userSpaceOnUse">
+      <path d="M41 4 L78 41 L41 78 L4 41 Z" fill="none" stroke="#d8b765" stroke-opacity=".24" stroke-width="2"/>
+      <circle cx="41" cy="41" r="8" fill="none" stroke="#d8b765" stroke-opacity=".20" stroke-width="2"/>
+    </pattern>
+  </defs>
+
+  <rect width="1916" height="821" fill="url(#bg)"/>
+  <rect x="1588" width="328" height="821" fill="url(#zellige)" opacity=".75"/>
+  <path d="M0 94 C168 6 308 0 440 28" fill="none" stroke="#e5c987" stroke-width="10" opacity=".45"/>
+  <path d="M0 732 C390 610 672 760 994 672 C1290 590 1516 590 1916 692" fill="none" stroke="url(#gold)" stroke-width="8" opacity=".70"/>
+  <path d="M0 775 C360 664 708 772 1040 707 C1350 646 1618 645 1916 746" fill="none" stroke="#d7b561" stroke-width="3" opacity=".45"/>
+
+  <g transform="translate(136 128)">
+    <circle cx="82" cy="82" r="74" fill="#070604" stroke="url(#gold)" stroke-width="5"/>
+    <path d="M82 28 C56 48 45 72 45 104 L45 122 L119 122 L119 104 C119 72 108 48 82 28Z" fill="none" stroke="url(#gold)" stroke-width="7" stroke-linejoin="round"/>
+    <circle cx="63" cy="84" r="5" fill="#f2cf78"/><circle cx="82" cy="84" r="5" fill="#f2cf78"/><circle cx="101" cy="84" r="5" fill="#f2cf78"/>
+    <path d="M42 129 C58 112 106 112 122 129" fill="none" stroke="url(#gold)" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="61" cy="132" r="9" fill="#d7a947"/><circle cx="82" cy="132" r="10" fill="#d7a947"/><circle cx="103" cy="132" r="9" fill="#d7a947"/>
+  </g>
+
+  <g transform="translate(304 144)">
+    <text x="0" y="58" font-family="Arial, Helvetica, sans-serif" font-size="74" letter-spacing="24" fill="#15120f">BABNA</text>
+    <text x="202" y="110" font-family="Arial, Helvetica, sans-serif" font-size="30" letter-spacing="18" fill="#bd872c">CONNECT</text>
+    <line x1="0" y1="104" x2="132" y2="104" stroke="#bd872c" stroke-width="3"/>
+    <line x1="420" y1="104" x2="520" y2="104" stroke="#bd872c" stroke-width="3"/>
+  </g>
+
+  <g transform="translate(136 310)">
+    <text x="0" y="64" font-family="Georgia, 'Times New Roman', serif" font-size="74" fill="#15120f">Babna Connect</text>
+    <line x1="0" y1="104" x2="154" y2="104" stroke="url(#gold)" stroke-width="4"/>
+    <text x="0" y="168" font-family="Arial, Helvetica, sans-serif" font-size="31" fill="#202020">La super-app qui connecte</text>
+    <text x="0" y="208" font-family="Arial, Helvetica, sans-serif" font-size="31" fill="#202020">citoyens, commerces et services.</text>
+  </g>
+
+  <g transform="translate(126 560)" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" fill="#1b1712">
+    <g transform="translate(35 0)"><rect x="-18" y="-18" width="36" height="28" rx="8" fill="none" stroke="#c9974a" stroke-width="4"/><circle cx="0" cy="-4" r="3" fill="#c9974a"/><text y="58" font-size="18">Échangez</text></g>
+    <g transform="translate(130 0)"><path d="M-18 14 L18 14 L14 -18 L-14 -18Z" fill="none" stroke="#c9974a" stroke-width="4"/><path d="M-9 -18 C-7 -34 7 -34 9 -18" fill="none" stroke="#c9974a" stroke-width="4"/><text y="58" font-size="18">Achetez</text></g>
+    <g transform="translate(225 0)"><rect x="-18" y="-20" width="36" height="38" rx="4" fill="none" stroke="#c9974a" stroke-width="4"/><line x1="-18" y1="-8" x2="18" y2="-8" stroke="#c9974a" stroke-width="4"/><text y="58" font-size="18">Réservez</text></g>
+    <g transform="translate(320 0)"><rect x="-23" y="-16" width="46" height="30" rx="5" fill="none" stroke="#c9974a" stroke-width="4"/><line x1="-18" y1="-5" x2="18" y2="-5" stroke="#c9974a" stroke-width="4"/><text y="58" font-size="18">Payez</text></g>
+    <g transform="translate(415 0)"><circle cx="0" cy="-4" r="18" fill="none" stroke="#c9974a" stroke-width="4"/><path d="M0 -18 L5 -8 L16 -7 L8 0 L10 12 L0 6 L-10 12 L-8 0 L-16 -7 L-5 -8Z" fill="none" stroke="#c9974a" stroke-width="3"/><text y="58" font-size="18">Profitez</text></g>
+    <g transform="translate(510 0)"><path d="M0 -28 L24 -18 C22 8 13 23 0 31 C-13 23 -22 8 -24 -18Z" fill="none" stroke="#c9974a" stroke-width="4"/><path d="M-8 -3 L-1 6 L12 -10" fill="none" stroke="#c9974a" stroke-width="4"/><text y="58" font-size="18">Simplifiez</text></g>
+  </g>
+
+  <g filter="url(#shadow)">
+    <g transform="translate(724 238)">
+      <rect x="0" y="0" width="260" height="470" rx="32" fill="#050505" stroke="#222" stroke-width="4"/>
+      <rect x="18" y="36" width="224" height="398" rx="18" fill="#10100e"/>
+      <text x="38" y="78" font-family="Arial" font-size="21" font-weight="700" fill="#fff">Marketplace</text>
+      <rect x="34" y="100" width="190" height="32" rx="10" fill="#20201e"/>
+      <g fill="#d8a946"><rect x="34" y="152" width="40" height="40" rx="10"/><rect x="86" y="152" width="40" height="40" rx="10"/><rect x="138" y="152" width="40" height="40" rx="10"/><rect x="190" y="152" width="40" height="40" rx="10"/></g>
+      <g><rect x="34" y="222" width="56" height="110" rx="8" fill="#f5e4bd"/><rect x="102" y="222" width="56" height="110" rx="8" fill="#f5e4bd"/><rect x="170" y="222" width="56" height="110" rx="8" fill="#f5e4bd"/></g>
+      <g fill="#1c1c1a"><rect x="34" y="360" width="45" height="45" rx="10"/><rect x="91" y="360" width="45" height="45" rx="10"/><rect x="148" y="360" width="45" height="45" rx="10"/><rect x="205" y="360" width="45" height="45" rx="10"/></g>
+    </g>
+
+    <g transform="translate(955 108)">
+      <rect x="0" y="0" width="314" height="646" rx="44" fill="#050505" stroke="url(#gold)" stroke-width="5"/>
+      <rect x="20" y="52" width="274" height="540" rx="26" fill="#11100e"/>
+      <rect x="105" y="22" width="105" height="26" rx="13" fill="#000"/>
+      <text x="103" y="82" font-family="Arial" font-size="30" letter-spacing="12" fill="#f2cf78">BABNA</text>
+      <text x="38" y="130" font-family="Arial" font-size="17" fill="#fff">Bonjour, Ahmed</text>
+      <rect x="38" y="154" width="238" height="86" rx="16" fill="#1b1712" stroke="#60491c"/>
+      <text x="54" y="190" font-family="Arial" font-size="18" fill="#f1cc6e">Bienvenue sur</text>
+      <text x="54" y="216" font-family="Arial" font-size="20" font-weight="700" fill="#f1cc6e">Babna Connect</text>
+      <text x="38" y="292" font-family="Arial" font-size="24" font-weight="700" fill="#fff">Services</text>
+      <g fill="#141412" stroke="#60491c" stroke-width="2"><rect x="38" y="312" width="72" height="72" rx="14"/><rect x="122" y="312" width="72" height="72" rx="14"/><rect x="206" y="312" width="72" height="72" rx="14"/><rect x="38" y="398" width="72" height="72" rx="14"/><rect x="122" y="398" width="72" height="72" rx="14"/><rect x="206" y="398" width="72" height="72" rx="14"/></g>
+      <g fill="#f1cc6e" font-family="Arial" font-size="13" text-anchor="middle"><text x="74" y="356">Chat</text><text x="158" y="356">Market</text><text x="242" y="356">Booking</text><text x="74" y="442">Pay</text><text x="158" y="442">Services</text><text x="242" y="442">Fidélité</text></g>
+      <rect x="38" y="500" width="110" height="72" rx="14" fill="#1b1712" stroke="#60491c"/><rect x="166" y="500" width="110" height="72" rx="14" fill="#1b1712" stroke="#60491c"/>
+      <rect x="58" y="560" width="72" height="34" rx="10" fill="url(#gold)"/>
+    </g>
+
+    <g transform="translate(1260 238)">
+      <rect x="0" y="0" width="510" height="320" rx="18" fill="#080808" stroke="#222" stroke-width="5"/>
+      <rect x="26" y="34" width="458" height="236" rx="10" fill="#11100e"/>
+      <text x="64" y="78" font-family="Arial" font-size="24" font-weight="700" fill="#fff">Tableau de bord</text>
+      <g fill="#1b1b18" stroke="#3f341d"><rect x="64" y="105" width="90" height="60" rx="10"/><rect x="174" y="105" width="90" height="60" rx="10"/><rect x="284" y="105" width="90" height="60" rx="10"/><rect x="394" y="105" width="70" height="60" rx="10"/></g>
+      <g font-family="Arial"><text x="80" y="132" font-size="13" fill="#aaa">Revenus</text><text x="80" y="154" font-size="18" font-weight="700" fill="#fff">120 450 DH</text><text x="190" y="132" font-size="13" fill="#aaa">Commandes</text><text x="190" y="154" font-size="18" font-weight="700" fill="#fff">320</text><text x="300" y="132" font-size="13" fill="#aaa">Clients</text><text x="300" y="154" font-size="18" font-weight="700" fill="#fff">1 248</text></g>
+      <rect x="64" y="188" width="250" height="70" rx="12" fill="#191916" stroke="#3f341d"/>
+      <path d="M82 240 C112 198 136 245 164 218 C196 188 216 238 250 205 C272 183 286 192 302 176" fill="none" stroke="#e0b24b" stroke-width="4"/>
+      <rect x="332" y="188" width="132" height="70" rx="12" fill="#191916" stroke="#3f341d"/>
+      <circle cx="354" cy="210" r="10" fill="#e0b24b"/><text x="374" y="216" font-family="Arial" font-size="13" fill="#fff">Nouvelle commande</text>
+    </g>
+  </g>
+</svg>

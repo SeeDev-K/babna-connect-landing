@@ -1,0 +1,161 @@
+.container-wide {
+  width: min(100% - 2rem, 1320px);
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.section-padding {
+  padding-top: clamp(4rem, 8vw, 7rem);
+  padding-bottom: clamp(4rem, 8vw, 7rem);
+}
+
+#root {
+  min-height: 100dvh;
+  width: 100%;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+}
+
+img,
+svg,
+video,
+canvas {
+  max-width: 100%;
+}
+
+.hero-title {
+  font-size: clamp(3rem, 8vw, 6.7rem);
+  line-height: 0.92;
+  letter-spacing: -0.07em;
+  text-wrap: balance;
+}
+
+.premium-card,
+.premium-card-dark {
+  border-radius: 2rem;
+  border: 1px solid rgba(201, 162, 74, 0.16);
+}
+
+.premium-card {
+  background: rgba(255, 255, 255, 0.76);
+  box-shadow: 0 18px 55px rgba(0, 77, 53, 0.08);
+}
+
+.premium-card-dark {
+  background: rgba(255, 255, 255, 0.055);
+  box-shadow: 0 28px 90px rgba(0, 0, 0, 0.22);
+}
+
+.btn-gold,
+.btn-primary,
+.btn-line-light,
+.btn-line-gold,
+.btn-line-green {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  border-radius: 999px;
+  padding: 0.9rem 1.35rem;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.btn-gold,
+.btn-primary {
+  border: 1px solid rgba(240, 216, 144, 0.46);
+  background: linear-gradient(135deg, #C9974A, #F0D890);
+  color: #15100b;
+  box-shadow: 0 16px 45px rgba(201, 162, 74, 0.18);
+}
+
+.btn-line-light,
+.btn-line-gold,
+.btn-line-green {
+  border: 1px solid rgba(201, 162, 74, 0.28);
+  background: rgba(255, 255, 255, 0.06);
+  color: inherit;
+}
+
+.btn-line-gold {
+  color: #C9A24A;
+}
+
+.btn-line-green {
+  color: #004D35;
+  background: rgba(255, 255, 255, 0.72);
+}
+
+.zellige {
+  background-image: radial-gradient(circle, rgba(201, 162, 74, 0.18) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+/* Header logo and black scroll background */
+header.fixed,
+header.sticky {
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0.96), rgba(5, 4, 3, 0.88)) !important;
+  border-bottom: 1px solid rgba(201, 162, 74, 0.18) !important;
+  box-shadow: 0 18px 55px rgba(0, 0, 0, 0.28);
+  backdrop-filter: blur(18px) saturate(1.25);
+  -webkit-backdrop-filter: blur(18px) saturate(1.25);
+}
+
+header.fixed img[alt="Babna Connect"],
+header.sticky img[alt="Babna Connect"] {
+  display: block;
+  width: auto;
+  height: clamp(54px, 4.8vw, 72px) !important;
+  max-width: min(360px, 42vw);
+  object-fit: contain;
+  object-position: left center;
+  background: #000;
+  padding: 0.42rem 0.75rem;
+  border-radius: 0.85rem;
+  border: 1px solid rgba(201, 162, 74, 0.16);
+  box-shadow: 0 14px 34px rgba(0, 0, 0, 0.34);
+}
+
+header.fixed > .container-wide,
+header.sticky > .container-wide {
+  height: clamp(82px, 6.2vw, 96px) !important;
+}
+
+/* Contacts professionnels are now on a dedicated page. Hide the old email column in generated dedicated-page footers. */
+footer .container-wide > div:first-child > div:nth-child(3) {
+  display: none;
+}
+
+@media (max-width: 900px) {
+  .container-wide {
+    width: min(100% - 1.25rem, 1320px);
+  }
+
+  header.fixed img[alt="Babna Connect"],
+  header.sticky img[alt="Babna Connect"] {
+    height: 56px !important;
+    max-width: 260px;
+    padding: 0.36rem 0.55rem;
+  }
+}
+
+@media (max-width: 640px) {
+  .section-padding {
+    padding-top: 3.5rem;
+    padding-bottom: 3.5rem;
+  }
+
+  header.fixed > .container-wide,
+  header.sticky > .container-wide {
+    height: 76px !important;
+  }
+
+  header.fixed img[alt="Babna Connect"],
+  header.sticky img[alt="Babna Connect"] {
+    height: 48px !important;
+    max-width: 190px;
+  }
+}

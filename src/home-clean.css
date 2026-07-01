@@ -1,0 +1,33 @@
+.main-wrap > section:not(#hero):not(#modules):not(#waitlist) {
+  display: none !important;
+}
+
+#hero {
+  background: #0b0806 !important;
+}
+
+#hero .hero-bg.zellige {
+  opacity: 0.05 !important;
+}
+
+#hero .hero-title {
+  letter-spacing: -0.07em !important;
+  line-height: 0.95 !important;
+}
+
+#modules {
+  background: #f7f0e2 !important;
+}
+
+#modules .section-title::after {
+  content: " Les pages dédiées donnent plus de détails.";
+  color: #c9a24a;
+}
+
+#waitlist {
+  background: #0b0806 !important;
+}
+
+.site-footer {
+  display: block !important;
+}

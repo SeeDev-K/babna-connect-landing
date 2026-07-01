@@ -1,0 +1,10 @@
+.babna-page-visual {
+  width: 100%;
+}
+.babna-page-visual img {
+  max-height: none;
+}
+.babna-page-grid {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+}

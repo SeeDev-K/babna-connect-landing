@@ -135,7 +135,9 @@ export function Button<E extends ElementType = 'button'>(props: ButtonProps<E>) 
   return useRender({
     render,
     defaultTagName: 'button',
-    ref: ref as Ref<Element> | undefined,
+    // Base UI and React can resolve duplicate React type identities in workspaces.
+    // The runtime ref is still a valid React ref; this cast avoids that package-level type split.
+    ref: ref as any,
     props: {
       className: cls,
       ...(isNativeButton ? { type: 'button' as const } : {}),

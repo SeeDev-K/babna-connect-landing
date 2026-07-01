@@ -1,0 +1,25 @@
+/* Babna Connect premium assets integration layer */
+.asset-image-premium {
+  object-fit: contain;
+  display: block;
+}
+
+.asset-missing-note {
+  display: none;
+}
+
+.premium-product-showcase {
+  max-height: 0;
+  overflow: hidden;
+  padding: 0;
+  margin: 0;
+  opacity: 0;
+}
+
+#babna-home-extra {
+  max-height: 0;
+  overflow: hidden;
+  padding: 0;
+  margin: 0;
+  opacity: 0;
+}
